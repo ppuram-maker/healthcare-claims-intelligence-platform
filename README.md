@@ -2,9 +2,6 @@
 
 A beginner-friendly, interview-ready healthcare data engineering and analytics project built by combining the most useful parts of two reference projects into one clean, simple pipeline—without heavy big-data tooling.
 
-* **Reference 1 (Claims Dataset & SQL/Power BI Ideas):** `kaushikamit12/healthcare-insurance-claims-analysis`
-* **Reference 2 (ETL & MySQL Loading Patterns):** `arpit-systems/healthcare-analytics-pipeline`
-
 > **Privacy & Safety:** This project uses **100% synthetic healthcare claims data**. It contains **no hardcoded AWS keys or database passwords**, and it **never creates paid AWS resources automatically**.
 
 ---
