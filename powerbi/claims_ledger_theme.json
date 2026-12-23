@@ -1,0 +1,133 @@
+{
+  "name": "Claims Ledger - Healthcare Analytics",
+  "dataColors": [
+    "#2A7B6F",
+    "#C05640",
+    "#C88A2E",
+    "#1F4E5F",
+    "#5E7A76",
+    "#7EB6AC",
+    "#DF9483",
+    "#E3C17D"
+  ],
+  "background": "#F4F7F6",
+  "foreground": "#1B2E2B",
+  "tableAccent": "#2A7B6F",
+  "good": "#2A7B6F",
+  "bad": "#C05640",
+  "neutral": "#C88A2E",
+  "maximum": "#2A7B6F",
+  "center": "#C88A2E",
+  "minimum": "#F6E5E0",
+  "null": "#D8E2E0",
+  "textClasses": {
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#1B2E2B",
+      "fontSize": 26
+    },
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#1B2E2B",
+      "fontSize": 13
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#1B2E2B",
+      "fontSize": 11
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "color": "#556864",
+      "fontSize": 10
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#D8E2E0" } },
+            "radius": 8
+          }
+        ],
+        "outspacePane": [
+          {
+            "backgroundColor": { "solid": { "color": "#F4F7F6" } }
+          }
+        ],
+        "title": [
+          {
+            "show": true,
+            "fontColor": { "solid": { "color": "#1B2E2B" } },
+            "fontFamily": "Segoe UI Semibold",
+            "fontSize": 13,
+            "background": { "solid": { "color": "#FFFFFF" } }
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          {
+            "color": { "solid": { "color": "#1B2E2B" } },
+            "fontFamily": "Segoe UI Semibold",
+            "fontSize": 24
+          }
+        ],
+        "categoryLabels": [
+          {
+            "color": { "solid": { "color": "#556864" } },
+            "fontFamily": "Segoe UI",
+            "fontSize": 11
+          }
+        ]
+      }
+    },
+    "slicer": {
+      "*": {
+        "background": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#EBF1EF" } }
+          }
+        ],
+        "header": [
+          {
+            "show": true,
+            "fontColor": { "solid": { "color": "#1B2E2B" } },
+            "background": { "solid": { "color": "#EBF1EF" } },
+            "fontFamily": "Segoe UI Semibold"
+          }
+        ],
+        "items": [
+          {
+            "fontColor": { "solid": { "color": "#1B2E2B" } },
+            "background": { "solid": { "color": "#EBF1EF" } }
+          }
+        ]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "columnHeaders": [
+          {
+            "fontColor": { "solid": { "color": "#FFFFFF" } },
+            "backColor": { "solid": { "color": "#1F4E5F" } },
+            "fontFamily": "Segoe UI Semibold",
+            "fontSize": 10
+          }
+        ]
+      }
+    }
+  }
+}
